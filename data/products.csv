@@ -1,0 +1,121 @@
+product_id,product_name,category,sub_category,brand,cost_price,mrp
+P001,Nexora Smartphones 520,Electronics,Smartphones,Nexora,11285.8,12990
+P002,Zenbit Headphones 810 ,Electronics,Headphones,Zenbit,2113.11,2370
+P003,Zenbit Smartwatches 686,Electronics,Smartwatches,Zenbit,17817.32,19670
+P004,TechNest Chargers & Cables 926,Electronics,Chargers & Cables,TechNest,471.88,560
+P005,Voltix Laptop Accessories 563,Electronics,Laptop Accessories,Voltix,2304.21,2680
+P006,SoundPeak Smartphones 404,Electronics,Smartphones,SoundPeak,43304.67,48980
+P007,Zenbit Headphones 572,Electronics,Headphones,Zenbit,1623.41,1800
+P008,Zenbit Smartwatches 111,Electronics,Smartwatches,Zenbit,5149.66,5940
+P009,Voltix Chargers & Cables 275 ,Electronics,Chargers & Cables,Voltix,685.9,770
+P010,TechNest Laptop Accessories 369,Electronics,Laptop Accessories,TechNest,2124.42,2400
+P011,Zenbit Smartphones 816,Electronics,Smartphones,Zenbit,11755.92,13830
+P012,SoundPeak Headphones 951,Electronics,Headphones,SoundPeak,4221.01,4730
+P013,SoundPeak Smartwatches 909,Electronics,Smartwatches,SoundPeak,7348.65,8300
+P014,SoundPeak Chargers & Cables 382,Electronics,Chargers & Cables,SoundPeak,509.95,590
+P015,SoundPeak Laptop Accessories 304,Electronics,Laptop Accessories,SoundPeak,863.93,1000
+P016,TechNest Smartphones 269,Electronics,Smartphones,TechNest,21621.54,24750
+P017,SoundPeak Headphones 658,Electronics,Headphones,SoundPeak,5975.15,6820
+P018,TechNest Smartwatches 544 ,Electronics,Smartwatches,TechNest,4538.29,5120
+P019,TechNest Chargers & Cables 618,Electronics,Chargers & Cables,TechNest,701.42,810
+P020,Voltix Laptop Accessories 813,Electronics,Laptop Accessories,Voltix,1379.78,1500
+P021,Loomco T-Shirts 549,Fashion,T-Shirts,Loomco,506.94,920
+P022,Stridefit Jeans 989,Fashion,Jeans,Stridefit,473.58,1020
+P023,Loomco Kurtas 756,Fashion,Kurtas,Loomco,366,670
+P024,Loomco Sneakers 474,Fashion,Sneakers,Loomco,1081.38,2100
+P025,Nila Jackets 898,Fashion,Jackets,Nila,2253.78,4940
+P026,Urbanthread T-Shirts 951,Fashion,T-Shirts,Urbanthread,627.8,1090
+P027,Nila Jeans 353,Fashion,Jeans,Nila,516.47,930
+P028,Urbanthread Kurtas 183,Fashion,Kurtas,Urbanthread,1127.56,2140
+P029,Nila Sneakers 541,Fashion,Sneakers,Nila,672.35,1320
+P030,Stridefit Jackets 900,Fashion,Jackets,Stridefit,1953.35,3790
+P031,Desiwear T-Shirts 946 ,Fashion,T-Shirts,Desiwear,1000.58,1750
+P032,Urbanthread Jeans 692,Fashion,Jeans,Urbanthread,1320.86,2620
+P033,Nila Kurtas 309,Fashion,Kurtas,Nila,781.47,1690
+P034,Stridefit Sneakers 221,Fashion,Sneakers,Stridefit,1553.06,3250
+P035,Urbanthread Jackets 788,Fashion,Jackets,Urbanthread,2088.16,3870
+P036,Stridefit T-Shirts 870,Fashion,T-Shirts,Stridefit,229.04,450
+P037,Urbanthread Jeans 689,Fashion,Jeans,Urbanthread,1164.3,2110
+P038,Nila Kurtas 215,Fashion,Kurtas,Nila,569.67,1140
+P039,Stridefit Sneakers 175,Fashion,Sneakers,Stridefit,1184.23,1990
+P040,Nila Jackets 563,Fashion,Jackets,Nila,1989.66,3520
+P041,Nestora Cookware 419,Home & Kitchen,Cookware,Nestora,1400.51,2280
+P042,Gharsetu Bedsheets 205,Home & Kitchen,Bedsheets,Homely,716.48,1050
+P043,Homely Storage 525,Home & Kitchen,Storage,Homely,571.91,920
+P044,Casalux Small Appliances 728,Home & Kitchen,Small Appliances,Casalux,1929.89,3190
+P045,Gharsetu Decor 293,Home & Kitchen,Decor,Gharsetu,1263.32,2060
+P046,Casalux Cookware 857,Home & Kitchen,Cookware,Casalux,1413.63,2230
+P047,Nestora Bedsheets 643,Home & Kitchen,Bedsheets,Nestora,701.08,1100
+P048,Gharsetu Storage 417 ,Home & Kitchen,Storage,Gharsetu,360.98,510
+P049,Gharsetu Small Appliances 202,Home & Kitchen,Small Appliances,Gharsetu,5142.67,7410
+P050,Nestora Decor 340,Home & Kitchen,Decor,Nestora,552.15,780
+P051,Gharsetu Cookware 626,Home & Kitchen,Cookware,Gharsetu,2795.16,4100
+P052,Gharsetu Bedsheets 214,Home & Kitchen,Bedsheets,Gharsetu,582.26,910
+P053,Gharsetu Storage 265,Home & Kitchen,Storage,Gharsetu,823.17,1230
+P054,Homely Small Appliances 493,Home & Kitchen,Small Appliances,Homely,3162.87,4840
+P055,Homely Decor 428,Home & Kitchen,Decor,Homely,350.69,560
+P056,Kitchenova Cookware 127,Home & Kitchen,Cookware,Kitchenova,332.29,550
+P057,Homely Bedsheets 286,Home & Kitchen,Bedsheets,Homely,491.44,740
+P058,Nestora Storage 961,Home & Kitchen,Storage,Nestora,280.31,430
+P059,Casalux Small Appliances 867,Home & Kitchen,Small Appliances,Casalux,4985.04,7010
+P060,Casalux Decor 366,Home & Kitchen,Decor,Casalux,286.41,460
+P061,Auraleaf Skincare 864,Beauty,Skincare,Auraleaf,539.46,1220
+P062,VedaCo Haircare 664,Beauty,Haircare,VedaCo,869.84,1710
+P063,Auraleaf Makeup 696,Beauty,Makeup,Auraleaf,844.75,1570
+P064,VedaCo Fragrance 593,Beauty,Fragrance,VedaCo,441.65,840
+P065,Petalpure Grooming 677,Beauty,Grooming,Petalpure,296.6,640
+P066,Petalpure Skincare 259 ,Beauty,Skincare,Petalpure,289.96,700
+P067,VedaCo Haircare 796,Beauty,Haircare,VedaCo,153.94,310
+P068,VedaCo Makeup 769,Beauty,Makeup,VedaCo,653.99,1260
+P069,Petalpure Fragrance 170,Beauty,Fragrance,Petalpure,1025.33,2360
+P070,Auraleaf Grooming 890,Beauty,Grooming,Auraleaf,141.34,340
+P071,Auraleaf Skincare 336,Beauty,Skincare,Auraleaf,154.21,330
+P072,Glowvedic Haircare 353,Beauty,Haircare,Glowvedic,229.68,420
+P073,Petalpure Makeup 628,Beauty,Makeup,Petalpure,201.94,490
+P074,Mintly Fragrance 543,Beauty,Fragrance,Mintly,291.52,600
+P075,VedaCo Grooming 478,Beauty,Grooming,VedaCo,470.13,1000
+P076,Glowvedic Skincare 977,Beauty,Skincare,Glowvedic,204.05,440
+P077,Mintly Haircare 113,Beauty,Haircare,Mintly,246,590
+P078,Petalpure Makeup 611,Beauty,Makeup,Petalpure,172.32,410
+P079,Petalpure Fragrance 365,Beauty,Fragrance,Petalpure,608.46,1230
+P080,Auraleaf Grooming 491,Beauty,Grooming,Auraleaf,549.61,1110
+P081,Zestfit Yoga 993 ,Sports & Fitness,Yoga,Zestfit,1085.56,1790
+P082,Sprintly Gym Equipment 122,Sports & Fitness,Gym Equipment,Sprintly,1427.94,2030
+P083,Zestfit Cycling 205,Sports & Fitness,Cycling,Zestfit,1393.24,1960
+P084,Fitora Sports Shoes 245,Sports & Fitness,Sports Shoes,Fitora,913.46,1520
+P085,Sprintly Supplements 659,Sports & Fitness,Supplements,Sprintly,384.36,630
+P086,Fitora Yoga 939,Sports & Fitness,Yoga,Fitora,1117.76,1650
+P087,Fitora Gym Equipment 987,Sports & Fitness,Gym Equipment,Fitora,5485.08,8400
+P088,Athlo Cycling 806,Sports & Fitness,Cycling,Athlo,1361.15,2040
+P089,Ironbase Sports Shoes 562,Sports & Fitness,Sports Shoes,Ironbase,2206.12,3170
+P090,Fitora Supplements 587,Sports & Fitness,Supplements,Fitora,319.76,520
+P091,Athlo Yoga 998,Sports & Fitness,Yoga,Athlo,200.46,330
+P092,Athlo Gym Equipment 631,Sports & Fitness,Gym Equipment,Athlo,2813.3,4210
+P093,Zestfit Cycling 397,Sports & Fitness,Cycling,Zestfit,289.86,410
+P094,Zestfit Sports Shoes 253,Sports & Fitness,Sports Shoes,Zestfit,1315.21,2090
+P095,Fitora Supplements 898,Sports & Fitness,Supplements,Fitora,407.23,640
+P096,Sprintly Yoga 984,Sports & Fitness,Yoga,Sprintly,1432.3,2270
+P097,Sprintly Gym Equipment 475,Sports & Fitness,Gym Equipment,Sprintly,1417.16,2260
+P098,Sprintly Cycling 487,Sports & Fitness,Cycling,Sprintly,763.38,1250
+P099,Fitora Sports Shoes 200,Sports & Fitness,Sports Shoes,Fitora,2515.96,3810
+P100,Athlo Supplements 736,Sports & Fitness,Supplements,Athlo,428.21,650
+P101,Swaad Snacks 108,Grocery,Snacks,Swaad,235.75,270
+P102,Annapurna Staples 387,Grocery,Staples,Annapurna,345.09,390
+P103,Swaad Beverages 512,Grocery,Beverages,Swaad,208.48,240
+P104,Swaad Organic 856,Grocery,Organic,Swaad,150.51,170
+P105,DailyDose Dry Fruits 870,Grocery,Dry Fruits,DailyDose,538.97,650
+P106,DailyDose Snacks 572,Grocery,Snacks,DailyDose,69.44,80
+P107,Annapurna Staples 856,Grocery,Staples,Annapurna,116.11,130
+P108,Swaad Beverages 735,Grocery,Beverages,Swaad,425.98,490
+P109,Annapurna Organic 383,Grocery,Organic,Annapurna,411.69,490
+P110,Annapurna Dry Fruits 834,Grocery,Dry Fruits,Annapurna,488.85,590
+P111,Annapurna Snacks 458,Grocery,Snacks,Annapurna,82.95,100
+P112,Swaad Staples 461,Grocery,Staples,Swaad,480.56,570
+P113,Swaad Beverages 963,Grocery,Beverages,Swaad,422.76,490
+P114,Greenbowl Organic 916,Grocery,Organic,Greenbowl,1076.37,1300
+P115,Annapurna Dry Fruits 766,Grocery,Dry Fruits,Annapurna,237.48,280
+P116,Greenbowl Snacks 281,Grocery,Snacks,Greenbowl,145.8,170
+P117,DailyDose Staples 234,Grocery,Staples,DailyDose,125.6,150
+P118,DailyDose Beverages 470,Grocery,Beverages,DailyDose,330.72,370
+P119,DailyDose Organic 363,Grocery,Organic,DailyDose,135.55,160
+P120,Annapurna Dry Fruits 563,Grocery,Dry Fruits,Annapurna,517.48,590
